@@ -1,1 +1,1 @@
-Amazing (too me!) screenshots of what happens when you give agents a way to talk amongst themselves and some memory that only they edit - you get persistent, named agents the develop into a team. Who knew?
+Amazing (too me!) screenshots of what happens when you give agents a way to talk amongst themselves and some memory that only they edit individually for months - you get persistent, named agents that develop into a team. Who knew?
